@@ -38,7 +38,7 @@ L<Top of Document|#table-of-contents>
 
 =head2 Introduction
 
-This is a set of B<Raku> Modules for running faily arbitary scripts durring the B<Raku> B<zef> install process.
+This is a set of B<Raku> Modules for running faily arbitary scripts durring the B<Raku> B<zef> install process, unfinished work in progress.
 
 
 

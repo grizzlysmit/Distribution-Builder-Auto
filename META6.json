@@ -12,7 +12,7 @@
       "File::Directory::Tree",
       "g++:from<bin>"
   ],
-  "description": "A zef builder to aid in Automating projects to Raku unfinished work in progress",
+  "description": "A zef builder to aid in Automating projects to Raku, unfinished work in progress",
   "license": "Artistic-2.0",
   "name": "Distribution::Builder::Auto",
   "perl": "6.d",
@@ -40,5 +40,5 @@
   ],
   "test-depends": [
   ],
-  "version": "1.0.23"
+  "version": "0.0.2"
 }

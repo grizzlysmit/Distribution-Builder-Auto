@@ -53,5 +53,5 @@ This library is free software; you can redistribute it and/or modify it under th
 Introduction
 ------------
 
-This is a set of **Raku** Modules for running faily arbitary scripts durring the **Raku** **zef** install process.
+This is a set of **Raku** Modules for running faily arbitary scripts durring the **Raku** **zef** install process, unfinished work in progress.
 
