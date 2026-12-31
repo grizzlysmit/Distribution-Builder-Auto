@@ -1,6 +1,8 @@
 #!/usr/bin/env raku
-use v6.*;
+#use v6.*;
+use v6.d;
 use Distribution::Builder::Auto;
+#use Grammar::Tracer;
 
 my %build = "actions" => {
                 '%vars' => {
@@ -16,6 +18,10 @@ my %build = "actions" => {
                     '$pod6' => "lib/Distribution/Builder/Auto.rakumod",
                     '$install-location'    => "",
                     '$lib-name'            => ""
+                }, 
+                "%main-frame" => {
+                    '$man-number'          => { 'value' => "3", 'type-name' => 'Str', 'def' => 'D', 'var' => "const-var",
+                                                        'null' => False, 'perms' => "r", 'name' => '$man-number', 'raku-class' => True }
                 }, 
                 "&before" => ["cmds",
                     ["cd", "t/cc/"],
@@ -49,9 +55,7 @@ my %build = "actions" => {
                 ], 
                 '@body-paths' => [
                     {
-                        '$type'               => "Man",
-                        '$man-number'         => { 'value' => "3", 'type-spec' => 'Str', 'definedness' => 'D', 'var' => "const-var",
-                                                            'null' => False, 'perms' => "r", 'name' => '$man-number', 'raku-class' => True }, 
+                        '$type'               => "Man", 
                         '$src-path'           => 'resources/doc/Distribution/Builder/Auto.$man-number',
                         '$global-install-dir' => '/usr/local/man/man$man-number/Distribution::Builder::Auto.$man-number',
                         '$local-install-dir'  => '$*HOME/man/man$man-number/Distribution::Builder::Auto.$man-number'
@@ -118,8 +122,8 @@ my %build = "actions" => {
                 '@fred' => [ 
                     { 
                         '$stuff0' => "stuff0",
-                        '$stuff1' => "stuff1",
-                        '$stuff2' => "stuff2"
+                        '$stuff1' => '{-$man-number ** 4}',
+                        '$stuff2' => '{ $man-number * $man-number ** $man-number + 3 + -$man-number ** 4 ÷ 3}'
                     },
                     {
                         '$stuff0' => "stuff0",
@@ -129,8 +133,8 @@ my %build = "actions" => {
                 ]
                 
             },
-            "debug"  => False,
-            "log"    => "/dev/null";
+            "debug"  => True,
+            "log"    => "/dev/tty";
 
 my %meta = Map.new: (:%build);
 
