@@ -27,7 +27,7 @@ Table of Contents
 
 =NAME Distribution::Builder::Auto 
 =AUTHOR Francis Grizzly Smit (grizzly@smit.id.au)
-=VERSION 0.0.2
+=VERSION 1.0.24
 =TITLE Distribution::Builder::Auto
 =SUBTITLE A set of B<Raku> module for running fairly arbitary scripts inside the META6.json files B«build» key.
 

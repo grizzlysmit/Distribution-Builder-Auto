@@ -133,7 +133,7 @@ my %build = "actions" => {
                 ]
                 
             },
-            "debug"  => True,
+            "debug"  => False,
             "log"    => "/dev/tty";
 
 my %meta = Map.new: (:%build);

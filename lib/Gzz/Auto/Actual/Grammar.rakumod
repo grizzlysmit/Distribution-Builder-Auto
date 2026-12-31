@@ -11,7 +11,7 @@ INIT my Bool:D $debug-grammar = False;
 #  following line.                 #
 #                                  #
 ####################################
-INIT use Grammar::Debugger; $debug-grammar = True;
+#INIT use Grammar::Debugger; $debug-grammar = True;
 #INIT $debug-grammar = True;
 #use Grammar::Tracer;
 
